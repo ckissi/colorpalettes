@@ -368,8 +368,33 @@ import palettes from "../data/palettes.json";
                           </g>
                         </svg>
 
+                        {/* Mobile: always visible */}
                         <div
-                          class="mt-4 hidden w-full flex-col items-center p-2 space-y-2 rounded-lg bg-opacity-95 duration-200 group-hover:flex"
+                          class="mt-4 flex w-full flex-col items-center p-2 space-y-2 rounded-lg bg-opacity-95 md:hidden"
+                          style={`background-color:${bg};`}
+                        >
+                          <div class="text-sm">
+                            Click color to copy to clipboard
+                          </div>
+                          <div class="flex p-2 space-x-2 bg-white border border-gray-300 rounded-lg">
+                            {palette.colors.map((color) => (
+                              <button
+                                type="button"
+                                class="w-14 h-14 rounded-md cursor-pointer border flex items-center justify-center text-xs text-gray-500 hover:scale-110 transform duration-200 copy-chip"
+                                style={`background-color:${color};`}
+                                data-color={color}
+                              >
+                                <span class="hidden bg-gray-900 text-gray-50 p-1 rounded-md">
+                                  copied
+                                </span>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+
+                        {/* Desktop: reveal on hover, positioned below SVG */}
+                        <div
+                          class="mt-4 hidden w-full flex-col items-center p-2 space-y-2 rounded-lg bg-opacity-95 bg-white/90 shadow-md ring-1 ring-gray-200 md:flex md:opacity-0 md:translate-y-2 md:pointer-events-none md:group-hover:opacity-100 md:group-hover:translate-y-0 md:group-hover:pointer-events-auto"
                           style={`background-color:${bg};`}
                         >
                           <div class="text-sm">
