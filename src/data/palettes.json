@@ -1,0 +1,486 @@
+[
+  {
+    "id": 1,
+    "name": null,
+    "colors": [
+      "#FFFFFD",
+      "#6200BE",
+      "#B3D93B",
+      "#FD7F52",
+      "#FFBD41"
+    ]
+  },
+  {
+    "id": 2,
+    "name": null,
+    "colors": [
+      "#E4E4E4",
+      "#403734",
+      "#FE8A01",
+      "#38322F",
+      "#111111"
+    ]
+  },
+  {
+    "id": 3,
+    "name": null,
+    "colors": [
+      "#050D21",
+      "#FFFDFB",
+      "#1A67F8",
+      "#C9D5EE",
+      "#B46CF8"
+    ]
+  },
+  {
+    "id": 4,
+    "name": null,
+    "colors": [
+      "#E1EEF3",
+      "#232428",
+      "#939FA1",
+      "#C7E4E8",
+      "#FFFFFF"
+    ]
+  },
+  {
+    "id": 5,
+    "name": null,
+    "colors": [
+      "#ECE5E6",
+      "#000000",
+      "#084653",
+      "#EEBA4C",
+      "#D4C2FA"
+    ]
+  },
+  {
+    "id": 6,
+    "name": null,
+    "colors": [
+      "#F3F3F3",
+      "#0F0F0F",
+      "#F0572F",
+      "#F6BA1E",
+      "#000000"
+    ]
+  },
+  {
+    "id": 7,
+    "name": null,
+    "colors": [
+      "#3E4098",
+      "#FFFFFF",
+      "#69F085",
+      "#E1D956",
+      "#9ABBEB"
+    ]
+  },
+  {
+    "id": 8,
+    "name": null,
+    "colors": [
+      "#000000",
+      "#D6E3E4",
+      "#31CB53",
+      "#F6FF81",
+      "#D6E3E2"
+    ]
+  },
+  {
+    "id": 9,
+    "name": null,
+    "colors": [
+      "#353849",
+      "#FFFFFF",
+      "#03CC90",
+      "#232734",
+      "#3F4354"
+    ]
+  },
+  {
+    "id": 10,
+    "name": null,
+    "colors": [
+      "#1F1F23",
+      "#FFFFFF",
+      "#F8EF12",
+      "#3F3E41",
+      "#A5AC8C"
+    ]
+  },
+  {
+    "id": 11,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#3F3F3F",
+      "#FF7C5F",
+      "#107263",
+      "#FFDE62"
+    ]
+  },
+  {
+    "id": 12,
+    "name": null,
+    "colors": [
+      "#FEFEFE",
+      "#272727",
+      "#91CAC9",
+      "#E6ED96",
+      "#D4EBEA"
+    ]
+  },
+  {
+    "id": 13,
+    "name": null,
+    "colors": [
+      "#FEFEFE",
+      "#1C1C1C",
+      "#DD8B6B",
+      "#81978B",
+      "#A0BEE6"
+    ]
+  },
+  {
+    "id": 14,
+    "name": null,
+    "colors": [
+      "#F7FBFF",
+      "#13212A",
+      "#FDC23E",
+      "#C4DAE3",
+      "#000000"
+    ]
+  },
+  {
+    "id": 15,
+    "name": null,
+    "colors": [
+      "#FFC500",
+      "#000000",
+      "#EF474C",
+      "#FFFFFF",
+      "#393220"
+    ]
+  },
+  {
+    "id": 16,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#000000",
+      "#00196D",
+      "#F75652",
+      "#d1d5dc"
+    ]
+  },
+  {
+    "id": 17,
+    "name": null,
+    "colors": [
+      "#F7F9F8",
+      "#303030",
+      "#97C6CF",
+      "#89C09F",
+      "#E9B24C"
+    ]
+  },
+  {
+    "id": 18,
+    "name": null,
+    "colors": [
+      "#fbfbf8",
+      "#24282C",
+      "#D3F36A",
+      "#EAE9E2",
+      "#CDDFE3"
+    ]
+  },
+  {
+    "id": 19,
+    "name": null,
+    "colors": [
+      "#edeef5",
+      "#252324",
+      "#70c88e",
+      "#f6a541",
+      "#d1d2dd"
+    ]
+  },
+  {
+    "id": 20,
+    "name": null,
+    "colors": [
+      "#ffffff",
+      "#010101",
+      "#4c3060",
+      "#f0e092",
+      "#ddd6d1"
+    ]
+  },
+  {
+    "id": 21,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#363636",
+      "#53B3FF",
+      "#c2e2d5",
+      "#e4d7c5"
+    ]
+  },
+  {
+    "id": 22,
+    "name": null,
+    "colors": [
+      "#F9FBFC",
+      "#0B033C",
+      "#FF6652",
+      "#C7E3EE",
+      "#F0D1CD"
+    ]
+  },
+  {
+    "id": 23,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#2E2523",
+      "#CCE3BD",
+      "#FFE8AB",
+      "#E4D6D2"
+    ]
+  },
+  {
+    "id": 24,
+    "name": null,
+    "colors": [
+      "#b3b2ad",
+      "#393736",
+      "#FEFEFE",
+      "#FFF1A7",
+      "#F5BF74"
+    ]
+  },
+  {
+    "id": 25,
+    "name": null,
+    "colors": [
+      "#FDFDFD",
+      "#3E4653",
+      "#34D0B2",
+      "#60FCA2",
+      "#7F8C8C"
+    ]
+  },
+  {
+    "id": 26,
+    "name": null,
+    "colors": [
+      "#F9F9F9",
+      "#12134E",
+      "#FC5768",
+      "#7B7BA9",
+      "#F3B888"
+    ]
+  },
+  {
+    "id": 27,
+    "name": null,
+    "colors": [
+      "#f3f7fe",
+      "#44536B",
+      "#94BAFF",
+      "#CFE6D0",
+      "#FFD8CC"
+    ]
+  },
+  {
+    "id": 28,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#003004",
+      "#FECB3E",
+      "#5F5FFC",
+      "#8280A2"
+    ]
+  },
+  {
+    "id": 29,
+    "name": null,
+    "colors": [
+      "#ECEBE5",
+      "#000000",
+      "#BBB7AF",
+      "#FC4921",
+      "#C8B598"
+    ]
+  },
+  {
+    "id": 30,
+    "name": null,
+    "colors": [
+      "#FEFFFE",
+      "#424761",
+      "#FF556D",
+      "#1597B0",
+      "#2F3F63"
+    ]
+  },
+  {
+    "id": 31,
+    "name": null,
+    "colors": [
+      "#FAFAFA",
+      "#23434F",
+      "#6D7C8B",
+      "#DFE4E5",
+      "#EE5555"
+    ]
+  },
+  {
+    "id": 32,
+    "name": null,
+    "colors": [
+      "#08243B",
+      "#D4D4D6",
+      "#C79360",
+      "#5E6F7C",
+      "#756151"
+    ]
+  },
+  {
+    "id": 33,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#1F2125",
+      "#A3ACFF",
+      "#F1B28E",
+      "#1B444F"
+    ]
+  },
+  {
+    "id": 34,
+    "name": null,
+    "colors": [
+      "#D6EDED",
+      "#030300",
+      "#DD7F73",
+      "#316A74",
+      "#FAFAFA"
+    ]
+  },
+  {
+    "id": 35,
+    "name": null,
+    "colors": [
+      "#fcfaf7",
+      "#030300",
+      "#E8DDC1",
+      "#D0DADA",
+      "#B3A593"
+    ]
+  },
+  {
+    "id": 36,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#464062",
+      "#EEC390",
+      "#81645A",
+      "#4D436B"
+    ]
+  },
+  {
+    "id": 37,
+    "name": null,
+    "colors": [
+      "#292A44",
+      "#FFFFFF",
+      "#F8B75D",
+      "#E46B3F",
+      "#C4402A"
+    ]
+  },
+  {
+    "id": 38,
+    "name": null,
+    "colors": [
+      "#FCFCFC",
+      "#111111",
+      "#3FCAB7",
+      "#FF014F",
+      "#8446AB"
+    ]
+  },
+  {
+    "id": 39,
+    "name": null,
+    "colors": [
+      "#fcfcfc",
+      "#111111",
+      "#c5c5fe",
+      "#aeebdd",
+      "#fddab2"
+    ]
+  },
+  {
+    "id": 40,
+    "name": null,
+    "colors": [
+      "#0F0F0F",
+      "#F9EEF0",
+      "#158566",
+      "#E8BEE7",
+      "#F9EEF0"
+    ]
+  },
+  {
+    "id": 41,
+    "name": null,
+    "colors": [
+      "#F5F3E8",
+      "#214842",
+      "#258F67",
+      "#EFC368",
+      "#9EBCA6"
+    ]
+  },
+  {
+    "id": 42,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#0A174C",
+      "#D63964",
+      "#c6c6c6",
+      "#000000"
+    ]
+  },
+  {
+    "id": 43,
+    "name": null,
+    "colors": [
+      "#F5F7FF",
+      "#212941",
+      "#43BA7F",
+      "#FF5218",
+      "#E21B27"
+    ]
+  },
+  {
+    "id": 44,
+    "name": null,
+    "colors": [
+      "#FFFFFF",
+      "#1D0D3C",
+      "#FEC667",
+      "#79C9DE",
+      "#A4DD69"
+    ]
+  }
+]

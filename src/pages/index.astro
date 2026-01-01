@@ -1,0 +1,434 @@
+---
+import Base from "../layouts/Base.astro";
+import palettes from "../data/palettes.json";
+---
+
+<Base>
+  <main class="my-10" id="top">
+    <div class="fixed z-10 top-3 right-3">
+      <script
+        type="text/javascript"
+        src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js"
+        data-name="bmc-button"
+        data-slug="csabakissi"
+        data-color="#FFDD00"
+        data-emoji=""
+        data-font="Cookie"
+        data-text="Buy me a coffee"
+        data-outline-color="#000000"
+        data-font-color="#000000"
+        data-coffee-color="#ffffff"></script>
+    </div>
+
+    <h1 class="mx-auto my-20 text-2xl font-bold text-center md:text-5xl">
+      Actionable Color Palettes
+    </h1>
+    <p class="max-w-md mx-auto mb-20 text-center">
+      30+ Hand curated color palettes. To see the preview just click on the
+      palette.
+    </p>
+
+    <div class="container mx-auto">
+      <!-- Preview grid -->
+      <div class="grid grid-cols-2 gap-4 p-4 md:grid-cols-4">
+        {
+          palettes.map((palette) => (
+            <div>
+              <a href={`#${palette.id}`}>
+                <div class="flex justify-center p-2 space-x-2 bg-white border border-gray-300 rounded-lg hover:shadow-lg">
+                  {palette.colors.map((color) => (
+                    <div
+                      style={`background-color: ${color};`}
+                      class="flex items-center justify-center text-xs text-gray-500 border rounded-md cursor-pointer w-14 h-14"
+                    />
+                  ))}
+                </div>
+              </a>
+            </div>
+          ))
+        }
+      </div>
+
+      {/* Detail sections */}
+      <div class="space-y-10">
+        {
+          palettes.map((palette) => (
+            <div class="my-3 mt-3">
+              <div
+                class="relative flex flex-col p-8 pb-12 mx-4 space-y-16 border md:flex-row md:p-20 md:space-y-0 group"
+                style={`background-color:${palette.colors[0] ?? "#ffffff"};`}
+                id={`${palette.id}`}
+              >
+                <div>
+                  <a
+                    href="#top"
+                    class="absolute p-1 text-gray-900 duration-200 transform bg-white border border-gray-900 rounded-full top-10 right-10 hover:text-gray-50 hover:bg-gray-900"
+                    aria-label="Back to top"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-6"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                      <line x1="12" y1="5" x2="12" y2="19" />
+                      <line x1="18" y1="11" x2="12" y2="5" />
+                      <line x1="6" y1="11" x2="12" y2="5" />
+                    </svg>
+                  </a>
+                  <div class="absolute px-3 py-1 bg-gray-800 rounded-full top-10 left-10 text-gray-50">
+                    {palette.id}
+                  </div>
+                </div>
+
+                <div class="flex flex-col space-y-6 md:w-3/5 md:p-20 md:space-y-16">
+                  <h1
+                    class="text-3xl font-bold md:text-6xl"
+                    style={`color: ${palette.colors[1] ?? "#111"};`}
+                  >
+                    Find a{" "}
+                    <span
+                      id="t1"
+                      style={`color: ${palette.colors[2] ?? "#222"};`}
+                    >
+                      great
+                    </span>{" "}
+                    color palette for
+                    <span
+                      id="t2"
+                      style={`color: ${palette.colors[3] ?? "#333"};`}
+                    >
+                      {" "}
+                      your{" "}
+                    </span>
+                    <span
+                      id="t3"
+                      style={`color: ${palette.colors[4] ?? "#444"};`}
+                    >
+                      next
+                    </span>{" "}
+                    project
+                  </h1>
+                  <p
+                    class="text-lg font-light"
+                    style={`color: ${palette.colors[1] ?? "#111"};`}
+                  >
+                    Best color palettes you can find here
+                  </p>
+                  <div>
+                    <button
+                      id="btn"
+                      style={`background-color: ${palette.colors[2] ?? "#000"}; color:${palette.colors[0] ?? "#fff"};`}
+                      class="px-6 py-4 text-2xl duration-200 transform rounded-lg hover:scale-105"
+                    >
+                      Action Button
+                    </button>
+                  </div>
+                </div>
+
+                <div class="md:w-2/5">
+                  {(() => {
+                    const bg = palette.colors[0] ?? "#FFFFFD";
+                    const accentA =
+                      palette.colors[4] ?? palette.colors[1] ?? "#FFBD41";
+                    const accentB = palette.colors[3] ?? "#FD7F52";
+                    const accentC = palette.colors[2] ?? "#B3D93B";
+                    const clipId = `clip-${palette.id}`;
+                    return (
+                      <div class="relative">
+                        <svg
+                          width="100%"
+                          height="100%"
+                          viewBox="0 0 300 300"
+                          xmlns="http://www.w3.org/2000/svg"
+                          xmlns:xlink="http://www.w3.org/1999/xlink"
+                          class="w-full h-full"
+                        >
+                          <rect
+                            width="300"
+                            height="300"
+                            fill={bg}
+                            id="svgback"
+                          />
+                          <g transform="translate(0, 0)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <g clip-path={`url(#${clipId})`}>
+                                    <path
+                                      d="M50 50C77.6142 50 100 27.6142 100 0L0 0C0 27.6142 22.3858 50 50 50Z"
+                                      fill={accentA}
+                                    />
+                                    <path
+                                      d="M50 100C77.6142 100 100 77.6142 100 50L0 50C0 77.6142 22.3858 100 50 100Z"
+                                      fill={accentA}
+                                    />
+                                  </g>
+                                  <defs>
+                                    <clipPath id={clipId}>
+                                      <rect
+                                        width="100"
+                                        height="100"
+                                        fill="white"
+                                      />
+                                    </clipPath>
+                                  </defs>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(100, 0)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <g clip-path={`url(#${clipId})`}>
+                                    <path
+                                      d="M50 50C77.6142 50 100 27.6142 100 0L0 0C0 27.6142 22.3858 50 50 50Z"
+                                      fill={accentA}
+                                    />
+                                    <path
+                                      d="M50 100C77.6142 100 100 77.6142 100 50L0 50C0 77.6142 22.3858 100 50 100Z"
+                                      fill={accentA}
+                                    />
+                                  </g>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(200, 0)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <g clip-path={`url(#${clipId})`}>
+                                    <path
+                                      d="M100 50C100 22.3858 77.6142 0 50 0C22.3858 0 0 22.3858 0 50C0 63.987 0 87 0 100C9.5 100 36.3727 100 50 100C77.6142 100 100 77.6142 100 50Z"
+                                      fill={accentB}
+                                    />
+                                  </g>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(0, 100)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <path
+                                    d="M100 0C44.7715 0 0 44.7715 0 100H100V0Z"
+                                    fill={accentB}
+                                  />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(100, 100)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <g clip-path={`url(#${clipId})`}>
+                                    <path
+                                      d="M50 50C50 77.6142 72.3858 100 100 100L100 0C72.3858 0 50 22.3858 50 50Z"
+                                      fill={accentC}
+                                    />
+                                    <path
+                                      d="M0 50C0 77.6142 22.3858 100 50 100L50 0C22.3858 0 0 22.3858 0 50Z"
+                                      fill={accentC}
+                                    />
+                                  </g>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(200, 100)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <path
+                                    d="M100 0C44.7715 0 0 44.7715 0 100H100V0Z"
+                                    fill={accentB}
+                                  />
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(0, 200)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <g clip-path={`url(#${clipId})`}>
+                                    <path
+                                      d="M50 50C50 22.3858 27.6142 0 0 0L0 100C27.6142 100 50 77.6142 50 50Z"
+                                      fill={accentC}
+                                    />
+                                    <path
+                                      d="M100 50C100 22.3858 77.6142 0 50 0L50 100C77.6142 100 100 77.6142 100 50Z"
+                                      fill={accentC}
+                                    />
+                                  </g>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(100, 200)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <g clip-path={`url(#${clipId})`}>
+                                    <path
+                                      d="M0 100C55.2285 100 100 55.2285 100 0L0 0L0 100Z"
+                                      fill={accentC}
+                                    />
+                                  </g>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                          <g transform="translate(200, 200)">
+                            <g
+                              transform-origin="center"
+                              transform="scale(1, 1)"
+                            >
+                              <g
+                                transform-origin="center"
+                                transform="rotate(0, 50, 50)"
+                              >
+                                <g opacity="1">
+                                  <g clip-path={`url(#${clipId})`}>
+                                    <path
+                                      d="M0 50C0 22.3858 22.3858 0 50 0C77.6142 0 100 22.3858 100 50C100 63.987 100 87 100 100C90.5 100 63.6273 100 50 100C22.3858 100 0 77.6142 0 50Z"
+                                      fill={accentC}
+                                    />
+                                  </g>
+                                  <defs>
+                                    <clipPath id={`${clipId}-inv`}>
+                                      <rect
+                                        width="100"
+                                        height="100"
+                                        fill="white"
+                                        transform="matrix(1 0 0 -1 0 100)"
+                                      />
+                                    </clipPath>
+                                  </defs>
+                                </g>
+                              </g>
+                            </g>
+                          </g>
+                        </svg>
+
+                        <div
+                          class="mt-4 hidden w-full flex-col items-center p-2 space-y-2 rounded-lg bg-opacity-95 duration-200 group-hover:flex"
+                          style={`background-color:${bg};`}
+                        >
+                          <div class="text-sm">
+                            Click color to copy to clipboard
+                          </div>
+                          <div class="flex p-2 space-x-2 bg-white border border-gray-300 rounded-lg">
+                            {palette.colors.map((color) => (
+                              <button
+                                type="button"
+                                class="w-14 h-14 rounded-md cursor-pointer border flex items-center justify-center text-xs text-gray-500 hover:scale-110 transform duration-200 copy-chip"
+                                style={`background-color:${color};`}
+                                data-color={color}
+                              >
+                                <span class="hidden bg-gray-900 text-gray-50 p-1 rounded-md">
+                                  copied
+                                </span>
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })()}
+                </div>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="container mx-auto text-center">
+      Created by <a
+        href="https://www.csabakissi.com"
+        class="text-blue-500 underline"
+        target="_blank"
+        title="Csaba Kissi">Csaba Kissi</a
+      >
+    </div>
+  </main>
+</Base>
+
+<script>
+  document.addEventListener("click", async (event) => {
+    const root = event.target;
+    if (!(root instanceof Element)) return;
+    const target = root.closest(".copy-chip");
+    if (!(target instanceof HTMLElement)) return;
+    const color = target.dataset.color;
+    if (!color) return;
+    try {
+      await navigator.clipboard.writeText(color);
+      const tip = target.querySelector("span");
+      if (tip) {
+        tip.classList.remove("hidden");
+        setTimeout(() => tip.classList.add("hidden"), 1200);
+      }
+    } catch (e) {
+      console.warn("Copy failed", e);
+    }
+  });
+</script>
