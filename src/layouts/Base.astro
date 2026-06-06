@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import Footer from "../components/Footer.astro";
 
 const {
   title = "Actionable Color Palettes",
@@ -20,9 +21,30 @@ const {
     <meta property="og:description" content={description} />
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
-    <main class="min-h-screen px-4 py-10 md:px-8">
+    <main id="top" class="min-h-screen px-4 py-10 md:px-8">
       <slot />
     </main>
+    <Footer />
+    <a
+      href="#top"
+      aria-label="Back to top"
+      class="fixed bottom-5 right-5 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white/90 text-slate-700 shadow-lg shadow-slate-900/10 backdrop-blur transition-transform duration-200 hover:-translate-y-0.5 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-50"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="h-5 w-5"
+        aria-hidden="true"
+      >
+        <path d="M12 19V5" />
+        <path d="M5 12l7-7 7 7" />
+      </svg>
+    </a>
     <!-- Privacy-friendly analytics by Plausible -->
     <script
       async
